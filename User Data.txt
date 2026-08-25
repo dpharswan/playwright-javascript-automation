@@ -1,0 +1,32 @@
+demo web shop
+nats@gmail.com / Nats@2026
+
+https://rahulshettyacademy.com/client/#/auth/login
+dplay@gmail.com / Pharswan@123
+
+kavitapharswan92@gmail.com
+
+
+excel handling
+
+https://rahulshettyacademy.com/upload-download-test/index.html
+
+handlewebDialogs 
+
+https://rahulshettyacademy.com/AutomationPractice/
+
+Handling web tables in Playwright with JavaScript involves:
+
+Locating the table
+Counting rows and columns
+Reading cell data
+Finding rows by text
+Handling dynamic/paginated tables
+
+
+
+CALENDAR VALIDATION
+
+https://rahulshettyacademy.com/seleniumPractise/#/offers
+
+

@@ -1,0 +1,147 @@
+{
+  "cookies": [
+    {
+      "name": "_gcl_au",
+      "value": "1.1.975413810.1784619138.-.-.1784619138.579153043.1784619138.1784619138",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1792395138,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1854576957.1784619138",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1819179138.462368,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1784619138502.56776102999806355",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1792395140,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "li_sugr",
+      "value": "796130a1-fae6-49f5-a79c-ae5dd45f3555",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1792395140.064093,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&21ae2c93-f7ee-464a-892d-84ebde459143\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1816155140.064456,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=OGST04:s=O:r=O:a=O:p=O:g=3778:u=1:x=1:i=1784619139:t=1784705539:v=2:sig=AQHTiFYWT_5865VjE5rfnrUsEBZ21EP1\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1784705538.731022,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "UserMatchHistory",
+      "value": "AQKiI7fNYkulaQAAAZ-DlwHmWclrnRgA_nG41vfcXAttybiVnCZH-XQL7D90ya1_q47CzFIS9OY8MA",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1787211139.026972,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AnalyticsSyncHistory",
+      "value": "AQJtPdUtjmR3RQAAAZ-DlwHmfm8DHHx8K-045uurxywWPt7yp_AMepRJEWmkXErEaEh_cuJg1oRKK_AXAsc4LQ",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1787211139.027105,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bscookie",
+      "value": "\"v=1&20260721073219465ca895-4500-4f8a-8423-f8543f25921fAQFzz_jXNOJC0bf6KX-5l0L9jD2SMPry\"",
+      "domain": ".www.linkedin.com",
+      "path": "/",
+      "expires": 1816155138.424537,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_NVJT9K1HZ2",
+      "value": "GS2.1.s1784619138$o1$g0$t1784619140$j58$l0$h815363690",
+      "domain": ".rahulshettyacademy.com",
+      "path": "/",
+      "expires": 1819179140.208293,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUlbO1JwNyB7t3wXuvbySMdbe-PmdHR8UvcF6OSpA6NDmjPmLk4gV9DZCwMI",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1819179140.296267,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "aBQTfEfLJwQV0dDAQl3mBEAIr2ACLOwL0GO_1rWzXeE-1784619140.987316-1.0.1.1-gZhZcoNsOfyRT1FqRiYHZiFAUsnDu0qNa7A.aoUdOZyom_MeWv_RgtDikb2ctR7HNY1QelyoXLiMzeY15BZfUkvyGEx9L2TYzunMVNEN4j5Z9lYsxkiMNKugiAqHeErR",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1784620940.59466,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://rahulshettyacademy.com",
+      "localStorage": [
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gsid_dc\":{\"value\":{\"joinId\":\"sDvAuD1rq7zPK_QX5wnoZvTAmfEWxEmfzw\",\"lastJoinedTimeMs\":1784619137683},\"expires\":1784619437683},\"gcl_ctr\":{\"value\":{\"value\":1,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1784619138375},\"expires\":1792395138375}}"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1784619138486"
+        },
+        {
+          "name": "li_adsId",
+          "value": "bfec458f-6117-4ead-8d37-d4a4ee2f55af"
+        }
+      ]
+    }
+  ]
+}
